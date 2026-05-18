@@ -1,0 +1,33 @@
+{
+  "name": "novelvoice-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npm run build && electron .",
+    "dev": "node scripts/dev.cjs",
+    "dev:renderer": "vite --host 127.0.0.1",
+    "electron": "electron .",
+    "test:electron": "node --test electron/*.test.cjs scripts/*.test.cjs",
+    "test:frontend": "vitest run",
+    "build": "tsc && vite build"
+  },
+  "main": "electron/main.cjs",
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "electron": "^39.2.7",
+    "vite": "^7.2.7",
+    "typescript": "^5.9.3",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.1",
+    "@types/node": "^24.10.2",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "jsdom": "^27.3.0",
+    "vitest": "^4.0.16"
+  }
+}
