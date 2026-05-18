@@ -13,3 +13,4 @@
 - 2026-05-18: Restored the MVP slice 2 Tesseract-based screen-region OCR implementation after clarifying the requested rollback point.
 - 2026-05-18: Installed Tesseract via winget, added project-local Korean tessdata, and updated OCR adapter to find the Windows install path.
 - 2026-05-18: Added the NovelVoice MVP1 project overview, status, verification results, and next steps to README.md.
+- 2026-05-18: Renamed README screenshot assets to match the documented `docs/images/*` paths so GitHub can render them.
